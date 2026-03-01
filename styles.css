@@ -1,0 +1,128 @@
+﻿:root {
+  --bg: #000000;
+  --panel: #3a3a3a;
+  --line: #595959;
+  --text: #f2f2f2;
+  --muted: #c9c9c9;
+  --accent: #3a6f98;
+  --user: #6a6a6a;
+  --assistant: #5e5e5e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 16px;
+  gap: 12px;
+}
+
+.topbar {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.topbar h1 { margin: 0; font-size: 1.2rem; }
+.topbar p { margin: 4px 0 0; color: var(--muted); }
+
+.chat {
+  background: #4a4a4a;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 52vh;
+}
+
+.bubble {
+  max-width: 85%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  white-space: pre-wrap;
+  line-height: 1.45;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: var(--user);
+}
+
+.bubble.assistant {
+  align-self: flex-start;
+  background: var(--assistant);
+}
+
+.typing {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.composer {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  background: #5b5b5b;
+  font: inherit;
+  color: var(--text);
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+button {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 8px 12px;
+  background: #4a4a4a;
+  color: var(--text);
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #616161;
+  border-color: #7a7a7a;
+}
+
+@media (max-width: 640px) {
+  .bubble { max-width: 95%; }
+}
+
+
+
+
+
+
+
+
+

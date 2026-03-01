@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple AI Therapist</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>Simple AI Therapist</h1>
+        <p>Private, calm, supportive chat</p>
+      </header>
+
+      <section id="chat" class="chat" aria-live="polite"></section>
+
+      <form id="composer" class="composer">
+        <textarea id="message" rows="3" placeholder="Share what is on your mind... (Enter to send, Shift+Enter for new line)"></textarea>
+        <div class="actions">
+          <button type="button" id="clearBtn">Clear</button>
+          <button type="submit" id="sendBtn">Send</button>
+        </div>
+      </form>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
